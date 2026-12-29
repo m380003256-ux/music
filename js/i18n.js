@@ -4,13 +4,13 @@
         "音乐频道1": "Music Channel-1",
         "音乐频道2": "Music Channel-2",
         "音乐频道3": "Music Channel-3",
-        "哔哩哔哩": "Bilibili",
+        "音乐频道4": "Music Channel-4",
         "极高音质": "High Quality",
         "标准音质": "Standard Quality",
         "高品音质": "High Quality",
         "无损音质": "Lossless",
         "歌词将在此处同步显示": "Lyrics will be displayed here synchronously",
-        "Made by Wet Dream Boy，免费API来自GD音乐台(music.gdstudio.xyz)，仅供学习交流使用，请支持正版音乐奥！": "Made by Wet Dream Boy. Free API from GD Music (music.gdstudio.xyz). For educational purposes only, please support official releases!",
+        "Welcome to preview the audio using the online music player; please support officially licensed content!",
 
         // index.html
         "探索雷达": "Explore Radar",
