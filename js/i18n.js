@@ -1,9 +1,9 @@
 (function () {
     const translations = {
         // common
-        "网易云音乐": "Netease Music",
-        "酷我音乐": "Kuwo Music",
-        "JOOX音乐": "JOOX Music",
+        "音乐频道1": "Music Channel-1",
+        "音乐频道2": "Music Channel-2",
+        "音乐频道3": "Music Channel-3",
         "哔哩哔哩": "Bilibili",
         "极高音质": "High Quality",
         "标准音质": "Standard Quality",
