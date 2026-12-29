@@ -648,10 +648,10 @@ function buildAudioProxyUrl(url) {
 }
 
 const SOURCE_OPTIONS = [
-    { value: "netease", label: "网易云音乐" },
-    { value: "kuwo", label: "酷我音乐" },
-    { value: "joox", label: "JOOX音乐" },
-    { value: "bilibili", label: "哔哩哔哩" }
+    { value: "Music Channel1", label: "音乐频道1" },
+    { value: "Music Channel2", label: "音乐频道2" },
+    { value: "Music Channel3", label: "音乐频道3" },
+    { value: "Music Channel4", label: "音乐频道4" }
 ];
 
 function normalizeSource(value) {
